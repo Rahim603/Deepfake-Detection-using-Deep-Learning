@@ -1,0 +1,16 @@
+# Project 6 - Deepfake Detection using Deep Learning
+# Install PyTorch and torchvision using the official selector for your OS/hardware:
+# https://pytorch.org/get-started/locally/
+# Then install the remaining project dependencies with:
+# pip install -r requirements.txt
+
+pandas
+numpy
+scikit-learn
+Pillow
+matplotlib
+seaborn
+streamlit
+opencv-python
+requests
+tqdm
